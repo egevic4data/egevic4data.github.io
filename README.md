@@ -5,16 +5,16 @@
 ## 📂 Featured Projects
 #### 1.Global Software Sales Retailer Analysis.
 > **Tools:** `Excel``Power BI` `DAX` `Power Query`
-* **Business Problem:** Stakeholders lacked visibility into repeat purchase drivers and marketing channel ROI across customer cohorts.
+* **Business Problem:** Stakeholders lacked visibility into Repeat Purchase Drivers, Promotion & Campaign Effectiveness,	Product Bundling & Cross-Category Purchasing Trends and marketing channel ROI across customer cohorts.
 * **Solution:** Applied data analysis techniques to Investigate which software categories attract the most customers, which products encourage customers to return, which products are purchased together, and which categories struggle to retain customers.
 
-* **Key Impact:** Identified top-performing acquisition channels and delivered actionable recommendations to improve improve revenue, customer loyalty, overall business profitability and repeat purchase rates.
+* **Key Impact:** Identified top-performing acquisition channels and delivered actionable recommendations to improve revenue, customer loyalty, overall business profitability and repeat purchase rates.
 
 ---
 
 ### 📊 Data Cleaning & Visualization
 - Cleaned large datasets using Microsoft Excel.
-- Built visual reports to communicate key insights with Power BI.
+- Built visual reports to communicate key insights using Power BI.
 
 ---
 
