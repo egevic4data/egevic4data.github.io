@@ -80,7 +80,7 @@ I transform raw data into actionable insights through analytics, visualization, 
 
 - 💼 LinkedIn: https://www.linkedin.com/in/egevicdata77
 - 📧 Email: egevic4conk@gmail.com
-- 🌐 Portfolio: https://yourportfolio.com
+- 🌐 Portfolio: https://egevic4data.github.io
 
 ---
 
