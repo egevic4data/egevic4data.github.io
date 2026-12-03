@@ -1,5 +1,5 @@
 # egevic4data.github.io
-### Hi Am Egevic4Data 
+### Hi I'm Egesie Vincent Chinomso 
 
 **egevic4data/EGEVIC4DATA** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
